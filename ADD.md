@@ -1,0 +1,79 @@
+Welcome to the cardi-clock wiki!
+
+#Objective#
+Cardi-clock is an alarm clock app that turns off the alarm at a set heart rate. This forces people to get their blood flowing in the morning and helps them wake up earlier. 
+
+#Audience#
+The audience for this app consists of people who can wake up in the morning but press snooze many times before they get out of bed. Since this problem is common regardless of age, gender, profession, etc; the disposable income the audience has to have is enough to own a smartphone. Something to be careful of is the person's age, as you grow older exercise right after you wake up may be dangerous to their health. 
+
+#Experience#
+Every night, the user will set one alarm on the app. The next morning, the user will wake up from the alarm and start exercising. The user will measure their heartbeat, and if it is high enough it will turn the alarm off. Then the user will close the app and begin their day. The benefit of using this alarm clock is that users will be able to start their day refreshed and on time. They will feel horrible when the alarm is going off, but afterwards they should feel a sense of accomplishment for waking up on time. Exercising in the morning also provides benefits to the mental state of the user and makes them happier.
+
+####Similar apps####
+-Step out of bed
+
+-Mathe Alarm Clock
+
+-SpinMe alarm clock
+
+-Walk Up Alarm Clock
+
+#Technical#
+
+###External Services###
+-bauerjon's alarm clock template
+
+-heart rate measurer api?
+
+###Screens###
+-Home Screen -> Alarm List
+
+-Alarm List -> Add/Edit alarm
+
+-Add/Edit alarm -> label edit
+
+-Alarm is ringing -> Home
+
+###View/View Controllers/Classes###
+-Home Screen VC
+
+-Alarm List VC
+
+-Add/Edit alarm VC
+
+-Label VC
+
+-Alarm Ringing VC
+
+-HeartBeatMeasurer Class
+###Data Models###
+User Info: 1st time resting heart rate
+
+Device Info: Alarm that is set on
+
+#MVP Milestones#
+
+###Week 3###
+-Make alarm sound when the phone is locked
+
+-fix minor bugs in the interface
+###Week 4###
+-rebuild app in Swift
+
+-add animations to UI
+###Week 5###
+-add initial heart beat measure
+
+-test 5 users
+###Week 6###
+-Brush up
+
+-test users
+###Week 7###
+-Brush up
+
+-test users
+###Week 8###
+-Brush up
+
+-test users
