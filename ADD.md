@@ -18,6 +18,8 @@ Every night, the user will set one alarm on the app. The next morning, the user 
 
 -Walk Up Alarm Clock
 
+-Wake N Shake
+
 #Technical#
 
 ###External Services###
