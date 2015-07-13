@@ -64,12 +64,16 @@ Device Info: Alarm that is set on
 ###Week 4###
 -rebuild app in Swift
 
--add animations to UI
+-add disclaimer
 ###Week 5###
 -add initial heart beat measure
 
+-add animations to UI
+
 -test 5 users
 ###Week 6###
+-add animations to UI
+
 -Brush up
 
 -test users
