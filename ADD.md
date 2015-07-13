@@ -58,9 +58,9 @@ The competition tries to create a user experience that emphasizes the "evil" asp
 
 * HeartBeatMeasurer Class
 ###Data Models###
-User Info: 1st time resting heart rate
+* User Info: 1st time resting heart rate
 
-Device Info: Alarm that is set on
+* Device Info: Alarm that is set on
 
 #MVP Milestones#
 
