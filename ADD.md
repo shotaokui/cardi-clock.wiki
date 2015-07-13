@@ -9,6 +9,8 @@ The audience for this app consists of people who can wake up in the morning but 
 #Experience#
 Every night, the user will set one alarm on the app. The next morning, the user will be woken by the alarm. Then the user will be notified by the app to start exercising to turn the alarm off. The app will measure the user's heartbeat, and if it is high enough it will turn the alarm off. Then the user will close the app and begin their day. The benefit of using this alarm clock is that users will be able to start their day refreshed and on time. They will feel horrible when the alarm is going off, but afterwards they should feel a sense of accomplishment for waking up on time. Exercising in the morning also provides benefits to the mental state of the user and makes them happier.
 
+The competition tries to create a user experience that emphasizes the "evil" aspect of their clocks. So I want this app to be different and have an encouraging user experience that focuses on being healthy rather than annoying. I think this will keep the user coming back and able to tolerate the app. 
+
 ####Similar apps####
 -Step out of bed
 
