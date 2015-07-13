@@ -26,20 +26,20 @@ The competition tries to create a user experience that emphasizes the "evil" asp
 
 ###External Services###
 -bauerjon's alarm clock template
-  *https://github.com/bauerjon/Alarm-Clock-iOS
+  * https://github.com/bauerjon/Alarm-Clock-iOS
 
 -heart rate measurer
- *http://dl.dropbox.com/u/508075/SampleHeartRateApp.zip (WARNING: DOWNLOADS A PROJECT)
- *https://github.com/chroman/HeartBeats
- *http://www.ignaciomellado.es/blog/Measuring-heart-rate-with-a-smartphone-camera
+ * http://dl.dropbox.com/u/508075/SampleHeartRateApp.zip (WARNING: DOWNLOADS A PROJECT)
+ * https://github.com/chroman/HeartBeats
+ * http://www.ignaciomellado.es/blog/Measuring-heart-rate-with-a-smartphone-camera
 
 ###Screens###
 * Alarm List
  * Settings
  * Add/Edit Alarm
 * Heartrate Calculator
- *Check?
- *Motivational quote
+ * Check?
+ * Motivational quote
 
 ###View/View Controllers/Classes###
 -Alarm List VC
