@@ -12,23 +12,23 @@ Every night, the user will set one alarm on the app. The next morning, the user 
 The competition tries to create a user experience that emphasizes the "evil" aspect of their clocks. So I want this app to be different and have an encouraging user experience that focuses on being healthy rather than annoying. I think this will keep the user coming back and able to tolerate the app. 
 
 ####Similar apps####
--Step out of bed (https://itunes.apple.com/us/app/step-out-bed!-smart-alarm/id673120263?mt=8)
+* Step out of bed (https://itunes.apple.com/us/app/step-out-bed!-smart-alarm/id673120263?mt=8)
 
--Mathe Alarm Clock (https://itunes.apple.com/us/app/mathe-alarm-clock/id823532916?mt=8)
+* Mathe Alarm Clock (https://itunes.apple.com/us/app/mathe-alarm-clock/id823532916?mt=8)
 
--SpinMe alarm clock (https://itunes.apple.com/us/app/spinme-alarm-clock-guaranteed/id607979227?mt=8)
+* SpinMe alarm clock (https://itunes.apple.com/us/app/spinme-alarm-clock-guaranteed/id607979227?mt=8)
 
--Walk Up Alarm Clock (https://itunes.apple.com/us/app/walk-up-alarm-clock-smart/id661690243?mt=8)
+* Walk Up Alarm Clock (https://itunes.apple.com/us/app/walk-up-alarm-clock-smart/id661690243?mt=8)
 
--Wake N Shake (https://itunes.apple.com/us/app/wake-n-shake-alarm-clock/id461785823?mt=8)
+* Wake N Shake (https://itunes.apple.com/us/app/wake-n-shake-alarm-clock/id461785823?mt=8)
 
 #Technical#
 
 ###External Services###
--bauerjon's alarm clock template
+* bauerjon's alarm clock template
   * https://github.com/bauerjon/Alarm-Clock-iOS
 
--heart rate measurer
+* heart rate measurer
  * http://dl.dropbox.com/u/508075/SampleHeartRateApp.zip (WARNING: DOWNLOADS A PROJECT)
  * https://github.com/chroman/HeartBeats
  * http://www.ignaciomellado.es/blog/Measuring-heart-rate-with-a-smartphone-camera
@@ -44,19 +44,19 @@ The competition tries to create a user experience that emphasizes the "evil" asp
  * Motivational Quote
 
 ###View/View Controllers/Classes###
--Alarm List VC
+* Alarm List VC
 
--Add/Edit alarm VC
+* Add/Edit Alarm VC
 
--Settings VC
+* Settings VC
 
--Heartrate VC
+* Heart Rate VC
 
--Check VC?
+* Check VC?
 
--Motivational Quote VC
+* Motivational Quote VC
 
--HeartBeatMeasurer Class
+* HeartBeatMeasurer Class
 ###Data Models###
 User Info: 1st time resting heart rate
 
@@ -65,32 +65,32 @@ Device Info: Alarm that is set on
 #MVP Milestones#
 
 ###Week 3###
--Make alarm sound when the phone is locked
+* Make alarm sound when the phone is locked
 
--fix minor bugs in the interface
+* fix minor bugs in the interface
 ###Week 4###
--ask people if they would want to keep app in foreground or notifications? and silent/DND on or off?
+* ask people if they would want to keep app in foreground or notifications? and silent/DND on or off?
 
--rebuild app in Swift
+* rebuild app in Swift
 
--add disclaimer
+* add disclaimer
 ###Week 5###
--add initial heart beat measure
+* add initial heart beat measure
 
--add animations to UI
+* add animations to UI
 
--test 5 users
+* test 5 users
 ###Week 6###
--add animations to UI
+* add animations to UI
 
--Brush up
+* Brush up
 
--test users
+* test users
 ###Week 7###
--Brush up
+* Brush up
 
--test users
+* test users
 ###Week 8###
--Brush up
+* Brush up
 
--test users
+* test users
