@@ -34,12 +34,14 @@ The competition tries to create a user experience that emphasizes the "evil" asp
  * http://www.ignaciomellado.es/blog/Measuring-heart-rate-with-a-smartphone-camera
 
 ###Screens###
-* Alarm List
+* Alarm Component
+ * Alarm List
  * Settings
  * Add/Edit Alarm
-* Heartrate Calculator
+* Heart Rate Component
+ * Heart Rate Calculator
  * Check?
- * Motivational quote
+ * Motivational Quote
 
 ###View/View Controllers/Classes###
 -Alarm List VC
