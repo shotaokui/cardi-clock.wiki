@@ -12,42 +12,47 @@ Every night, the user will set one alarm on the app. The next morning, the user 
 The competition tries to create a user experience that emphasizes the "evil" aspect of their clocks. So I want this app to be different and have an encouraging user experience that focuses on being healthy rather than annoying. I think this will keep the user coming back and able to tolerate the app. 
 
 ####Similar apps####
--Step out of bed
+-Step out of bed (https://itunes.apple.com/us/app/step-out-bed!-smart-alarm/id673120263?mt=8)
 
--Mathe Alarm Clock
+-Mathe Alarm Clock (https://itunes.apple.com/us/app/mathe-alarm-clock/id823532916?mt=8)
 
--SpinMe alarm clock
+-SpinMe alarm clock (https://itunes.apple.com/us/app/spinme-alarm-clock-guaranteed/id607979227?mt=8)
 
--Walk Up Alarm Clock
+-Walk Up Alarm Clock (https://itunes.apple.com/us/app/walk-up-alarm-clock-smart/id661690243?mt=8)
 
--Wake N Shake
+-Wake N Shake (https://itunes.apple.com/us/app/wake-n-shake-alarm-clock/id461785823?mt=8)
 
 #Technical#
 
 ###External Services###
 -bauerjon's alarm clock template
+  *https://github.com/bauerjon/Alarm-Clock-iOS
 
--heart rate measurer api?
+-heart rate measurer
+ *http://dl.dropbox.com/u/508075/SampleHeartRateApp.zip (WARNING: DOWNLOADS A PROJECT)
+ *https://github.com/chroman/HeartBeats
+ *http://www.ignaciomellado.es/blog/Measuring-heart-rate-with-a-smartphone-camera
 
 ###Screens###
--Home Screen -> Alarm List
-
--Alarm List -> Add/Edit alarm
-
--Add/Edit alarm -> label edit
-
--Alarm is ringing -> Home
+* Alarm List
+ * Settings
+ * Add/Edit Alarm
+* Heartrate Calculator
+ *Check?
+ *Motivational quote
 
 ###View/View Controllers/Classes###
--Home Screen VC
-
 -Alarm List VC
 
 -Add/Edit alarm VC
 
--Label VC
+-Settings VC
 
--Alarm Ringing VC
+-Heartrate VC
+
+-Check VC?
+
+-Motivational Quote VC
 
 -HeartBeatMeasurer Class
 ###Data Models###
@@ -62,6 +67,8 @@ Device Info: Alarm that is set on
 
 -fix minor bugs in the interface
 ###Week 4###
+-ask people if they would want to keep app in foreground or notifications? and silent/DND on or off?
+
 -rebuild app in Swift
 
 -add disclaimer
