@@ -71,7 +71,7 @@ The competition tries to create a user experience that emphasizes the "evil" asp
 ###Week 4###
 * ask people if they would want to keep app in foreground or notifications? and silent/DND on or off?
 
-* rebuild app in Swift
+* rebuild app in Swift (Don't forget to add disclaimer!)
 
 * add disclaimer
 ###Week 5###
