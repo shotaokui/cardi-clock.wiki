@@ -75,6 +75,8 @@ The competition tries to create a user experience that emphasizes the "evil" asp
 
 * add disclaimer
 ###Week 5###
+* rebuild app in Swift (continue)
+
 * add initial heart beat measure
 
 * add animations to UI
