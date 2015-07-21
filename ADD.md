@@ -73,7 +73,7 @@ The competition tries to create a user experience that emphasizes the "evil" asp
 
 * rebuild app in Swift (Don't forget to add disclaimer!)
 
-* add disclaimer
+
 ###Week 5###
 * rebuild app in Swift (continue)
 
@@ -90,6 +90,8 @@ The competition tries to create a user experience that emphasizes the "evil" asp
 * test users
 ###Week 7###
 * Brush up
+
+* add disclaimer
 
 * test users
 ###Week 8###
